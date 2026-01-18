@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Jenny's Photography</h1>
+        <p>Capturing moments one shot at a time</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate photographer specializing in nature, portraits, and lifestyle photography.
+            This portfolio showcases some of my favorite work.
+        </p>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <h2>Photo Gallery</h2>
+        <div class="gallery">
+            <img src="images/photo1.jpg" alt="Photography sample 1">
+            <img src="images/photo2.jpg" alt="Photography sample 2">
+            <img src="images/photo3.jpg" alt="Photography sample 3">
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: jenny@example.com</p>
+        <p>Instagram: @jennysphotography</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Jenny's Photography. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
